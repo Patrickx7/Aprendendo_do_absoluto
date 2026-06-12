@@ -138,7 +138,7 @@ console.log(Number.isNaN);                          // TRUE <- forma correta de 
 const precoCorreto = 10.50;
 
 /*
-4. Confiar na coerção do == (veremos a seguir, em operadores).
+4. Confiar na coerção do == (veremos a seguir, em operadores).*/
 
 
 
